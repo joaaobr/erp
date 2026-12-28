@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: ${TEST_DB_URL:jdbc:postgresql://localhost:5432/comercialhub_test}
+    username: ${TEST_DB_USERNAME:comercialhub}
+    password: ${TEST_DB_PASSWORD:comercialhub}
+
+app:
+  environment: test
+  security:
+    bcrypt-strength: 4
+    jwt:
+      secret: ${TEST_JWT_SECRET:5uaZj0YPqhb47OHcOE/pGCTXlz4Iw3QtS9Rop47hxQZL7ofGBwRL0b/349iW4rk/AZY23zgtMRZ9BUATw4Uu6A==}
+
+logging:
+  level:
+    com.comercialhub: INFO
+    org.hibernate.SQL: WARN
+    org.testcontainers: WARN

@@ -1,0 +1,32 @@
+# Diretórios de build e cobertura
+target/
+dist/
+node_modules/
+coverage/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+!frontend/.env.development
+!frontend/.env.test
+!frontend/.env.production
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# E2E (capturas geradas)
+frontend/e2e/screenshots/
